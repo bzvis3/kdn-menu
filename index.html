@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كدن - KDN BURGER | طعم يرضيك</title>
+    <style>
+        :root {
+            --primary-orange: #ff5722; /* نفس درجة اللون في شعار كدن */
+            --dark-burgundy: #5d172e; /* لون قسم البرجر اللحم */
+            --bg-color: #ffffff;
+            --text-main: #333333;
+            --price-bg: #fff0eb;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #fcfcfc;
+            margin: 0;
+            padding: 10px;
+            color: var(--text-main);
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        /* Header (نفس الهوية في الصورة الثانية) */
+        .header {
+            text-align: center;
+            padding: 30px 20px;
+            border-bottom: 2px solid var(--primary-orange);
+            position: relative;
+        }
+
+        .logo-box {
+            background-color: var(--primary-orange);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.3rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .sub-header {
+            color: var(--primary-orange);
+            font-size: 1rem;
+            font-weight: bold;
+        }
+
+        /* التصنيفات الرئيسية */
+        .category-block {
+            margin-bottom: 30px;
+        }
+
+        .category-title {
+            background-color: #eee;
+            color: var(--text-main);
+            padding: 10px 15px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-right: 5px solid;
+            margin-top: 20px;
+        }
+
+        .category-title.beef {
+            border-right-color: var(--dark-burgundy);
+            color: var(--dark-burgundy);
+        }
+
+        .category-title.chicken {
+            border-right-color: var(--primary-orange);
+            color: var(--primary-orange);
+        }
+
+        .category-title.sides {
+            border-right-color: var(--dark-burgundy);
+            color: var(--dark-burgundy);
+        }
+
+        /* عناصر المنيو */
+        .item-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px dashed #e0e0e0;
+        }
+
+        .item-card:last-child {
+            border-bottom: none;
+        }
+
+        .item-info {
+            flex: 1;
+        }
+
+        .item-info h3 {
+            margin: 0 0 5px;
+            font-size: 1.1rem;
+            color: #222;
+        }
+
+        .item-info p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.4;
+        }
+
+        .price-box {
+            background-color: var(--price-bg);
+            color: var(--primary-orange);
+            padding: 8px 15px;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            white-space: nowrap;
+            margin-right: 15px;
+        }
+
+        /* أيقونة خصم اليوم */
+        .discount-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-orange);
+            margin: 10px auto;
+            font-weight: bold;
+        }
+
+        /* الفوتر */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #f9f9f9;
+            font-size: 0.8rem;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="logo-box">
+            <span>KDN</span>
+            <span style="font-size: 0.9rem;">| كدن |</span>
+        </div>
+        <div class="sub-header">طعم يرضيك <span style="font-size: 1.2rem;">🍔</span></div>
+    </div>
+
+    <div class="discount-icon">
+        <span>أكثر طلبـاً اليوم</span>
+        <span style="font-size: 1.2rem;">✅</span>
+    </div>
+
+    <div class="category-block">
+        <div class="category-title beef">
+            Beef Burgers | برجر اللحم <span style="float: left;">🥩</span>
+        </div>
+        
+        <div class="item-card">
+            <div class="item-info">
+                <h3>California Burger | كاليفورنيا برجر</h3>
+                <p>شريحة لحم مشوية، جبنة أمريكية، صلصة، وبصل.</p>
+            </div>
+            <div class="price-box">22 ريال</div>
+        </div>
+
+        <div class="item-card">
+            <div class="item-info">
+                <h3>Bacon KDN | بيكن كدن</h3>
+                <p>بيكن مقرمش، لحم بقري، بصل مكرمل، وصوص خاص.</p>
+            </div>
+            <div class="price-box">26 ريال</div>
+        </div>
+
+        <div class="item-card">
+            <div class="item-info">
+                <h3>Meat Truffle | ميت ترافل</h3>
+                <p>لحم، جبنة، صوص ترافل، وبصل مشوي.</p>
+            </div>
+            <div class="price-box">24 ريال</div>
+        </div>
+    </div>
+
+    <div class="category-block">
+        <div class="category-title chicken">
+            Fried Chicken Burgers | فرايد تشكن برجر <span style="float: left;">🍗</span>
+        </div>
+        
+        <div class="item-card">
+            <div class="item-info">
+                <h3>Kentucky Burger | كنتاكي برجر</h3>
+                <p>صدر دجاج مقلي، خس، صوص خاص، خبز بريوش.</p>
+            </div>
+            <div class="price-box">22 ريال</div>
+        </div>
+
+        <div class="item-card">
+            <div class="item-info">
+                <h3>Nashville Peri Peri | ناشفيل بيري بيري</h3>
+                <p>دجاج مقرمش بصوص بيري بيري الحار، خس، مايونيز.</p>
+            </div>
+            <div class="price-box">24 ريال</div>
+        </div>
+    </div>
+
+    <div class="category-block sides-section">
+        <div class="category-title sides">
+            Sides & Add-ons | فرايز وإضافات <span style="float: left;">🍟</span>
+        </div>
+        
+        <div class="item-card" style="padding-bottom: 5px;">
+            <div class="item-info">
+                <h3>فرايز عادي / مبهر</h3>
+            </div>
+            <div class="price-box">5 ريال</div>
+        </div>
+
+        <div class="item-card" style="padding-bottom: 5px;">
+            <div class="item-info">
+                <h3>فرايز كدن لحم</h3>
+            </div>
+            <div class="price-box">15 ريال</div>
+        </div>
+        
+        <div class="item-card" style="padding-bottom: 5px;">
+            <div class="item-info">
+                <h3>فرايز بيري بيري تشكن</h3>
+            </div>
+            <div class="price-box">10 ريال</div>
+        </div>
+
+        <div class="item-card" style="padding-bottom: 5px;">
+            <div class="item-info">
+                <h3>وجبة أطفال (شرائح لحم / دجاج)</h3>
+            </div>
+            <div class="price-box">10 ريال</div>
+        </div>
+        
+        <div class="item-card" style="padding-bottom: 5px;">
+            <div class="item-info">
+                <h3>آيس كريم KDN | كانزا</h3>
+            </div>
+            <div class="price-box">3 ريال</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>الأسعار تشمل ضريبة القيمة المضافة | الرياض</p>
+        <p>KDN Burger - طعم يرضيك 🍔</p>
+    </div>
+</div>
+
+</body>
+</html>
